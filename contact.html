@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакти — BudgetTrack</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">BudgetTrack</a>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="about.html">Про систему</a>
+      <a href="features.html">Функції</a>
+      <a href="contact.html">Контакти</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Зв'язок</h2>
+    <p>Маєте пропозиції або питання щодо BudgetTrack? Заповніть форму нижче (у демонстрації форма не відправляє дані на сервер).</p>
+
+    <form class="card" id="contactForm">
+      <label>Ім'я<input type="text" id="name" required></label>
+      <label>Email<input type="email" id="email" required></label>
+      <label>Повідомлення<textarea id="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn">Надіслати</button>
+    </form>
+
+    <div id="formMsg" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 BudgetTrack</p>
+  </footer>
+
+  <script>
+    // Проста імітація обробки форми (в локальному файлі)
+    document.addEventListener('DOMContentLoaded', function(){
+      var f = document.getElementById('contactForm');
+      if(f){
+        f.addEventListener('submit', function(e){
+          e.preventDefault();
+          var name = document.getElementById('name').value || 'Користувач';
+          document.getElementById('formMsg').textContent = 'Дякуємо, ' + name + '! Повідомлення прийнято (демо).';
+          f.reset();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

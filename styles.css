@@ -1,0 +1,31 @@
+:root{
+  --bg: #0f172a;
+  --card: #0b1220;
+  --muted: #94a3b8;
+  --accent: #0ea5e9;
+  --glass: rgba(255,255,255,0.03);
+  --text: #e6eef8;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:linear-gradient(180deg,var(--bg),#071029); color:var(--text); -webkit-font-smoothing:antialiased;}
+.container{max-width:1000px;margin:2.5rem auto;padding:1rem;}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;background:transparent;position:sticky;top:0;z-index:10}
+.logo{font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
+.nav a{margin:0 0.6rem;color:var(--muted);text-decoration:none}
+.hero{background:linear-gradient(135deg,rgba(14,165,233,0.12),rgba(2,6,23,0.25));padding:2rem;border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+.hero h1{margin:0 0 .5rem;font-size:2rem}
+.cta{margin-top:1rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;margin-right:.6rem;border:none;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.2rem}
+.features article{background:var(--glass);padding:1rem;border-radius:10px}
+.quick-features{margin-top:1.4rem;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:1rem;border-radius:10px}
+.site-footer{text-align:center;margin-top:3rem;color:var(--muted);padding:1rem}
+.card{background:var(--card);padding:1rem;border-radius:10px;color:var(--text);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+label{display:block;margin-bottom:.6rem;font-size:0.95rem}
+input,textarea{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+@media (max-width:700px){
+  .nav a{display:none}
+  .hero h1{font-size:1.5rem}
+  .container{padding:0.8rem}
+}
